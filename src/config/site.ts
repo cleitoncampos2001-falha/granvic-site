@@ -37,7 +37,7 @@ export const JURIDICO = {
  * Enquanto null, os CTAs de WhatsApp ficam desabilitados (não geram link quebrado).
  */
 export const WHATSAPP = {
-  numero: '5531992530148' as string | null, // oficial GRANVIC (gestor, 16/10)
+  numero: '5531971014128' as string | null, // oficial GRANVIC (gestor, 17/12)
   // Mensagens pré-preenchidas por origem (Mapa §7.2).
   mensagens: {
     home:
